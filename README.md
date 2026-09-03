@@ -1,145 +1,419 @@
-## Hi there 👋
+# 👋 Hey, I'm Sai Balaji
 
 <div align="center">
 
-<!-- Animated Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Sai%20Balaji%20Bontu&fontSize=50&fontColor=ffffff&fontAlignY=35&desc=AI%2FML%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Problem%20Solver&descAlignY=55&descSize=18&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,35:18181B,70:312E81,100:7C3AED&height=230&section=header&text=Sai%20Balaji%20Bontu&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Engineer%20%20%E2%80%A2%20%20ML%20Researcher%20%20%E2%80%A2%20%20Full-Stack%20Builder&descAlignY=61&descSize=18&animation=fadeIn"/>
 
-<!-- Typing Animation -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+Intelligent+Systems+%F0%9F%A4%96;RAG+%7C+LLMs+%7C+NLP+%7C+Full-Stack;CS+(AI%2FML)+@+Chandigarh+University;Turning+ideas+into+real+products+%F0%9F%9A%80)](https://git.io/typing-svg)
+<a href="https://github.com/SaiBalaji-2003">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=750&lines=Building+Intelligent+Systems+%F0%9F%A4%96;RAG+%7C+LLMs+%7C+Agentic+AI+%7C+NLP;IEEE+Published+AI+Researcher+%F0%9F%93%9A;From+Research+Papers+to+Production+Systems+%F0%9F%9A%80" />
+</a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=SaiBalaji-2003&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+<div align="center">
+
+### ⚡ AI Engineer • Researcher • Builder
+
+**I design intelligent systems that combine LLMs, retrieval, agents, knowledge graphs and modern full-stack engineering.**
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://sb-portfolio-eight.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sai-balaji-bontu-364011269/)
+[![GitHub](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SaiBalaji-2003)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saibalajijee@gmail.com)
+
+</div>
+
+---
+
+# 🧠 About Me
 
 ```python
-sai_balaji = {
-    "name":       "Bontu Sai Balaji",
-    "location":   "Visakhapatnam, India 🇮🇳",
-    "education":  "B.E. CSE (AI/ML) @ Chandigarh University (2022–2026)",
-    "focus":      ["LLMs", "RAG Systems", "NLP", "Full-Stack Development"],
-    "internship": "Wipro TalentNext – .NET Full Stack (Jul–Oct 2025)",
-    "languages":  ["Telugu (Native)", "English (Fluent)", "Hindi (Conversational)"],
-    "fun_fact":   "I build AI that reads legal docs so lawyers don't have to 📄⚖️"
-}
-```
+class SaiBalaji:
+
+    name = "Bontu Sai Balaji"
+    role = "AI Engineer & ML Researcher"
+
+    education = {
+        "degree": "B.E. Computer Science & Engineering (AI/ML)",
+        "university": "Chandigarh University",
+        "period": "2022 — 2026",
+        "status": "Graduate 🎓"
+    }
+
+    research = [
+        "AI-Driven Legal Document Summarization",
+        "Risk Assessment for the Indian Legal System",
+        "Privacy-Preserving Multimodal AI",
+        "Real-Time Call Center Assistance"
+    ]
+
+    interests = [
+        "LLMs",
+        "RAG Systems",
+        "Agentic AI",
+        "NLP",
+        "Knowledge Graphs",
+        "Multimodal AI",
+        "AI Applications"
+    ]
+
+    engineering = [
+        "Python",
+        "FastAPI",
+        "React",
+        "Next.js",
+        ".NET",
+        "SQL",
+        "Neo4j",
+        "FAISS",
+        "Azure"
+    ]
+
+    currently = "Turning research ideas into production-ready AI systems 🚀"
+````
 
 ---
 
-## 🛠️ Tech Stack
+# 🔬 IEEE-Published Research
 
-### 🤖 AI / ML
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white)
-![NLTK](https://img.shields.io/badge/NLTK-154f3c?style=for-the-badge&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+<div align="center">
 
-### 🌐 Full-Stack
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+## 📚 Research → Intelligence → Real-World Impact
 
-### 🗄️ Data & Cloud
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-FF6B35?style=for-the-badge&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+</div>
+
+### ⚖️ AI-Driven Legal Document Summarization and Risk Assessment
+
+**AI-driven legal intelligence for the Indian legal ecosystem**
+
+A research-driven approach combining **Large Language Models, Retrieval-Augmented Generation, Knowledge Graphs and semantic search** to analyze complex Indian legal documents, generate concise summaries and identify potential legal risks.
+
+**Core Areas**
+
+`LLMs` `RAG` `NLP` `Knowledge Graphs` `FAISS` `Legal AI`
+
+<a href="https://drive.google.com/file/d/1d3TWs6E6lir1OwAR5tcR5b6EvKYfNygx/view?usp=sharing">
+<img src="https://img.shields.io/badge/📄%20Read%20IEEE%20Research%20Paper-7C3AED?style=for-the-badge&logo=google-drive&logoColor=white"/>
+</a>
+
+<br/><br/>
 
 ---
 
-## 🚀 Featured Projects
+### 🛡️ ProActive-Agent: A Privacy-Preserving Multimodal Framework for Real-Time Call Center Assistance
+
+**Multimodal AI designed for intelligent and privacy-aware customer support**
+
+A research framework exploring **real-time multimodal AI agents** capable of understanding conversational context while incorporating privacy-preserving mechanisms for call-center environments.
+
+**Core Areas**
+
+`Multimodal AI` `Agents` `LLMs` `Privacy-Preserving AI` `Speech Intelligence` `Real-Time AI`
+
+<a href="https://drive.google.com/file/d/1C-FlCfXq_IIrCL7PSKrbp5YDRcd04CQu/view?usp=sharing">
+<img src="https://img.shields.io/badge/📄%20Read%20IEEE%20Research%20Paper-7C3AED?style=for-the-badge&logo=google-drive&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+# 🧬 AI Engineering Stack
+
+<div align="center">
+
+### 🤖 Artificial Intelligence
+
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow&perline=8"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/LLMs-18181B?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Agentic%20AI-4C1D95?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/NLP-312E81?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Knowledge%20Graphs-008CC1?style=for-the-badge&logo=neo4j&logoColor=white"/>
+<img src="https://img.shields.io/badge/FAISS-FF6B35?style=for-the-badge"/>
+
+### 🌐 Full-Stack Engineering
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,fastapi,dotnet,html,css,js&perline=8"/>
+
+### ☁️ Data & Cloud
+
+<img src="https://skillicons.dev/icons?i=azure,mysql,postgres,mongodb,git,github,docker&perline=8"/>
+
+</div>
+
+---
+
+# 🚀 Selected AI Projects
 
 <table>
 <tr>
-<td width="50%">
 
-### ⚖️ AI Legal Document Summarizer
-> KAG · LangChain · Neo4j · FAISS · HuggingFace
+<td width="50%" valign="top">
 
-AI-driven Indian legal document summarization system combining LLMs, knowledge graphs, and advanced NLP to generate concise summaries of court judgments and statutory texts.
+## ⚖️ Legal AI
 
-[![Repo](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SaiBalaji-2003/Legal-document-summarization)
+### AI Legal Document Summarizer
+
+**KAG • LangChain • Neo4j • FAISS • HuggingFace**
+
+An AI-powered legal intelligence system designed to process Indian legal documents and generate concise, context-aware summaries.
+
+**Highlights**
+
+* Knowledge-augmented generation
+* Legal document retrieval
+* Semantic search
+* Knowledge graph integration
+* LLM-based summarization
+
+<a href="https://github.com/SaiBalaji-2003/Legal-document-summarization">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-18181B?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
-<td width="50%">
 
-### 🧠 Emotion-Aware Mental Health Chatbot
-> NLP · LLMs · Sentiment Analysis · Streamlit
+<td width="50%" valign="top">
 
-Context-aware mental health chatbot with emotion detection and multilingual support — achieving **95% user satisfaction**. Provides empathetic, sentiment-driven responses.
+## 🧠 Emotion AI
 
-[![Repo](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SaiBalaji-2003/Mental-Health-Chatbot)
+### Emotion-Aware Mental Health Chatbot
+
+**NLP • LLMs • Sentiment Analysis • Streamlit**
+
+A context-aware conversational AI system combining emotion detection, sentiment analysis and multilingual interaction.
+
+**Highlights**
+
+* Emotion detection
+* Context-aware conversations
+* Multilingual support
+* Sentiment-driven responses
+* 95% user satisfaction
+
+<a href="https://github.com/SaiBalaji-2003/Mental-Health-Chatbot">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-18181B?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
+
 </tr>
+
 <tr>
-<td width="50%">
 
-### 🏥 MedVision
-> Generative AI · LLM · LangChain · Gemini API
+<td width="50%" valign="top">
 
-AI-powered medical image evaluation platform with predictive insights and preventive care suggestions. Improved diagnostic efficiency by **40%** with real-time conversational NLP.
+## 🏥 Generative AI
 
-[![Demo](https://img.shields.io/badge/Live%20Demo-FF4B4B?style=flat-square&logo=vercel&logoColor=white)](https://github.com/SaiBalaji-2003)
+### MedVision
+
+**Generative AI • Gemini • LangChain • LLM**
+
+AI-powered medical image evaluation platform designed to provide predictive insights and preventive-care suggestions.
+
+**Highlights**
+
+* Conversational AI
+* Generative AI
+* Medical image analysis
+* Real-time NLP
+* Predictive insights
+
+<a href="https://github.com/SaiBalaji-2003">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-18181B?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
-<td width="50%">
 
-### 📐 Agentic-RAG Math Professor
-> FastAPI · RAG · Agentic AI · React.js
+<td width="50%" valign="top">
 
-Cutting-edge AI platform achieving **95% accuracy** for mathematical problem-solving. Features dynamic query routing between real-time web search and a vector knowledge base, with **99.9% uptime**.
+## 📐 Agentic AI
 
-[![Repo](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SaiBalaji-2003)
+### Agentic-RAG Math Professor
+
+**FastAPI • RAG • Agentic AI • React**
+
+An intelligent mathematical reasoning platform using dynamic routing between web search and a vector knowledge base.
+
+**Highlights**
+
+* Agentic query routing
+* RAG pipeline
+* Real-time web retrieval
+* Vector knowledge base
+* React + FastAPI architecture
+
+<a href="https://github.com/SaiBalaji-2003">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-18181B?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
+
 </tr>
 </table>
 
 ---
 
-## 📜 Certifications
+# 🏗️ How I Build AI Systems
 
-| Certification | Issuer | Year |
-|---|---|---|
-| 🧠 Introduction to Generative AI for Data Analysis | Microsoft | 2025 |
-| ☁️ Azure AI Fundamentals (AZ-900) | Microsoft | 2024 |
-| 📊 IBM SPSS Predictive Analytics Modeller | IBM | 2024 |
-| 🐍 Python For Everybody | University of Michigan | 2023 |
-| 🤖 Machine Learning for All | University of London | 2023 |
+```mermaid
+flowchart LR
+
+    A[User / Application] --> B[API Layer]
+
+    B --> C{AI Router}
+
+    C --> D[LLM]
+    C --> E[RAG Pipeline]
+    C --> F[AI Agent]
+
+    E --> G[Vector Database]
+    E --> H[Knowledge Graph]
+
+    F --> I[Tools / Web Search]
+    F --> J[External APIs]
+
+    G --> K[Context]
+    H --> K
+
+    D --> L[Reasoning + Generation]
+    K --> L
+    I --> L
+    J --> L
+
+    L --> M[Production Response]
+
+    M --> N[React / Next.js UI]
+```
+
+### My preferred architecture
+
+**User → API → Router → Retrieval / Agents → Context → LLM → Response → UI**
+
+I focus on building AI systems that are not just demos, but are **retrievable, explainable, scalable and deployable.**
 
 ---
 
-## 📊 GitHub Stats
+# 📊 Engineering Snapshot
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=SaiBalaji-2003&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaiBalaji-2003&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=SaiBalaji-2003&theme=tokyonight&hide_border=true" />
+|      🧠 Focus     |    🔬 Research    |  🛠️ Engineering  |      🎓 Education     |
+| :---------------: | :---------------: | :---------------: | :-------------------: |
+| LLMs & Agentic AI |   IEEE Published  |   Full-Stack AI   |     B.E. CSE AI/ML    |
+|     RAG & NLP     | 2 Research Papers |  React + FastAPI  | Chandigarh University |
+|  Knowledge Graphs |      Legal AI     |   Python + .NET   |       2022–2026       |
+|   Multimodal AI   |     Privacy AI    | Azure + Databases |      Graduate 🎓      |
 
 </div>
 
 ---
 
-## 🤝 Connect With Me
+# 💼 Experience
+
+### Wipro TalentNext
+
+**.NET Full-Stack Engineering Intern**
+`Jul 2025 — Oct 2025`
+
+Worked across full-stack development with a focus on building and understanding enterprise-grade application workflows using the .NET ecosystem.
+
+**Focus:** `.NET` `C#` `Web Development` `SQL` `Full-Stack Engineering`
+
+---
+
+# 📜 Certifications
+
+| Certification                                      | Issuer                 | Year |
+| -------------------------------------------------- | ---------------------- | ---: |
+| 🧠 Introduction to Generative AI for Data Analysis | Microsoft              | 2025 |
+| ☁️ Azure AI Fundamentals (AZ-900)                  | Microsoft              | 2024 |
+| 📊 IBM SPSS Predictive Analytics Modeller          | IBM                    | 2024 |
+| 🐍 Python For Everybody                            | University of Michigan | 2023 |
+| 🤖 Machine Learning for All                        | University of London   | 2023 |
+
+---
+
+# 📈 GitHub Analytics
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://sb-portfolio-eight.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sai-balaji-bontu-364011269/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saibalajijee@gmail.com)
-[![X (Twitter)](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/imsaibalaji)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/starboy_baluu/)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SaiBalaji-2003&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaiBalaji-2003&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=SaiBalaji-2003&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SaiBalaji-2003&theme=tokyo-night&hide_border=true&area=true"/>
+
+</div>
+
+---
+
+# 🧭 Current Focus
+
+```text
+╭────────────────────────────────────────────────────────────╮
+│                                                            │
+│   🤖 Building with LLMs                                   │
+│                                                            │
+│   🔎 Advanced RAG & Knowledge Retrieval                    │
+│                                                            │
+│   🧩 Agentic AI & Tool-Using Systems                       │
+│                                                            │
+│   🎙️ Multimodal & Real-Time AI                             │
+│                                                            │
+│   ⚖️ AI for Legal & Enterprise Applications                │
+│                                                            │
+│   🚀 Taking AI Research → Production                       │
+│                                                            │
+╰────────────────────────────────────────────────────────────╯
+```
+
+---
+
+# 🌐 Let's Connect
+
+<div align="center">
+
+<a href="https://sb-portfolio-eight.vercel.app/">
+<img src="https://img.shields.io/badge/🌐%20Portfolio-7C3AED?style=for-the-badge"/>
+</a>
+
+<a href="https://www.linkedin.com/in/sai-balaji-bontu-364011269/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:saibalajijee@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://x.com/imsaibalaji">
+<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/starboy_baluu/">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### 💬 Open to
+
+**AI Engineering • ML Engineering • GenAI • Research • Full-Stack AI**
 
 </div>
 
@@ -147,21 +421,23 @@ Cutting-edge AI platform achieving **95% accuracy** for mathematical problem-sol
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=SaiBalaji-2003&color=blueviolet&style=flat-square&label=Profile+Views" />
+### ⚡ "Research deeply. Build intelligently. Ship relentlessly."
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer"/>
+<br/>
 
-</div><!--
-**SaiBalaji-2003/SaiBalaji-2003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,45:312E81,75:18181B,100:09090B&height=130&section=footer"/>
 
-Here are some ideas to get you started:
+</div>
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### One important upgrade I made
+
+I would **not** put the two papers under a generic “Publications” list. Your research is one of the strongest differentiators in your profile, so the README now makes it a major section:
+
+> **IEEE-Published Research → AI Engineering → Production Projects**
+
+That positioning is much stronger for **AI Engineer / GenAI Engineer / ML Engineer** applications than presenting yourself primarily as a recent graduate.
+
+Also, I kept the Google Drive buttons exactly as you supplied them, so clicking **“Read IEEE Research Paper”** goes directly to each paper.
+
+If you later give me your **actual IEEE Xplore publication URLs**, I strongly recommend replacing the Drive buttons with **“IEEE Xplore” + “PDF”** buttons. That would make the research section look considerably more authoritative.
