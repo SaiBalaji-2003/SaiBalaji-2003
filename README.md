@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,30:1E1B4B,65:4C1D95,100:7C3AED&height=240&section=header&text=Sai%20Balaji%20Bontu&fontSize=54&fontColor=FFFFFF&fontAlignY=36&desc=AI%2FML%20Fresher%20%20%E2%80%A2%20%20Published%20Researcher%20%20%E2%80%A2%20%20GenAI%20Builder&descAlignY=60&descSize=19&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,30:0E7490,65:0891B2,100:22D3EE&height=240&section=header&text=Sai%20Balaji%20Bontu&fontSize=54&fontColor=FFFFFF&fontAlignY=36&desc=AI%2FML%20Fresher%20%20%E2%80%A2%20%20Published%20Researcher%20%20%E2%80%A2%20%20GenAI%20Builder&descAlignY=60&descSize=19&animation=fadeIn" width="100%"/>
 
 <a href="https://github.com/SaiBalaji-2003">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=820&lines=Building+Intelligent+Systems;RAG+%7C+LLMs+%7C+Agentic+AI+%7C+Knowledge+Graphs;2+International+Conference+Papers;Research+deeply.+Build+intelligently.+Ship+relentlessly." alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=820&lines=Building+Intelligent+Systems;RAG+%7C+LLMs+%7C+Agentic+AI+%7C+Knowledge+Graphs;2+International+Conference+Papers;Research+deeply.+Build+intelligently.+Ship+relentlessly." alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -167,9 +167,9 @@ Campus AI adoption and community engagement.
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=SaiBalaji-2003&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" alt="GitHub stats"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaiBalaji-2003&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=SaiBalaji-2003&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com?user=SaiBalaji-2003&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SaiBalaji-2003&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" width="100%"/>
+<img src="https://ghchart.rshah.org/0891B2/SaiBalaji-2003" alt="Contribution graph" width="100%"/>
 
 </div>
 
@@ -198,6 +198,6 @@ Campus AI adoption and community engagement.
 
 ### ⚡ "Research deeply. Build intelligently. Ship relentlessly."
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,45:312E81,75:18181B,100:09090B&height=130&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,45:0891B2,75:0E7490,100:0F172A&height=130&section=footer" width="100%"/>
 
 </div>
