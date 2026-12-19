@@ -5,7 +5,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,35:18181B,70:312E81,100:7C3AED&height=230&section=header&text=Sai%20Balaji%20Bontu&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Engineer%20%20%E2%80%A2%20%20ML%20Researcher%20%20%E2%80%A2%20%20Full-Stack%20Builder&descAlignY=61&descSize=18&animation=fadeIn"/>
 
 <a href="https://github.com/SaiBalaji-2003">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=750&lines=Building+Intelligent+Systems+%F0%9F%A4%96;RAG+%7C+LLMs+%7C+Agentic+AI+%7C+NLP;IEEE+Published+AI+Researcher+%F0%9F%93%9A;From+Research+Papers+to+Production+Systems+%F0%9F%9A%80" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=750&lines=Building+Intelligent+Systems+%F0%9F%A4%96;RAG+%7C+LLMs+%7C+Agentic+AI+%7C+NLP;Published+AI+Researcher+%F0%9F%93%9A;From+Research+Papers+to+Production+Systems+%F0%9F%9A%80" />
 </a>
 
 <br/>
@@ -80,7 +80,7 @@ class SaiBalaji:
 
 ---
 
-# 🔬 IEEE-Published Research
+# 🔬 Published Research
 
 <div align="center">
 
@@ -92,6 +92,8 @@ class SaiBalaji:
 
 **AI-driven legal intelligence for the Indian legal ecosystem**
 
+*Accepted & presented at ReDCySec-2025, Sharda University (Dec 2025) · Springer Lecture Notes in Electrical Engineering (LNEE) proceedings*
+
 A research-driven approach combining **Large Language Models, Retrieval-Augmented Generation, Knowledge Graphs and semantic search** to analyze complex Indian legal documents, generate concise summaries and identify potential legal risks.
 
 **Core Areas**
@@ -99,7 +101,7 @@ A research-driven approach combining **Large Language Models, Retrieval-Augmente
 `LLMs` `RAG` `NLP` `Knowledge Graphs` `FAISS` `Legal AI`
 
 <a href="https://drive.google.com/file/d/1d3TWs6E6lir1OwAR5tcR5b6EvKYfNygx/view?usp=sharing">
-<img src="https://img.shields.io/badge/📄%20Read%20IEEE%20Research%20Paper-7C3AED?style=for-the-badge&logo=google-drive&logoColor=white"/>
+<img src="https://img.shields.io/badge/📄%20Read%20Research%20Paper-7C3AED?style=for-the-badge&logo=google-drive&logoColor=white"/>
 </a>
 
 <br/><br/>
@@ -110,6 +112,8 @@ A research-driven approach combining **Large Language Models, Retrieval-Augmente
 
 **Multimodal AI designed for intelligent and privacy-aware customer support**
 
+*Presented at AIR 2026, Nazarbayev University, Kazakhstan (May 2026)*
+
 A research framework exploring **real-time multimodal AI agents** capable of understanding conversational context while incorporating privacy-preserving mechanisms for call-center environments.
 
 **Core Areas**
@@ -117,7 +121,7 @@ A research framework exploring **real-time multimodal AI agents** capable of und
 `Multimodal AI` `Agents` `LLMs` `Privacy-Preserving AI` `Speech Intelligence` `Real-Time AI`
 
 <a href="https://drive.google.com/file/d/1C-FlCfXq_IIrCL7PSKrbp5YDRcd04CQu/view?usp=sharing">
-<img src="https://img.shields.io/badge/📄%20Read%20IEEE%20Research%20Paper-7C3AED?style=for-the-badge&logo=google-drive&logoColor=white"/>
+<img src="https://img.shields.io/badge/📄%20Read%20Research%20Paper-7C3AED?style=for-the-badge&logo=google-drive&logoColor=white"/>
 </a>
 
 </div>
@@ -309,7 +313,7 @@ I focus on building AI systems that are not just demos, but are **retrievable, e
 
 |      🧠 Focus     |    🔬 Research    |  🛠️ Engineering  |      🎓 Education     |
 | :---------------: | :---------------: | :---------------: | :-------------------: |
-| LLMs & Agentic AI |   IEEE Published  |   Full-Stack AI   |     B.E. CSE AI/ML    |
+| LLMs & Agentic AI |   Springer + AIR 2026  |   Full-Stack AI   |     B.E. CSE AI/ML    |
 |     RAG & NLP     | 2 Research Papers |  React + FastAPI  | Chandigarh University |
 |  Knowledge Graphs |      Legal AI     |   Python + .NET   |       2022–2026       |
 |   Multimodal AI   |     Privacy AI    | Azure + Databases |      Graduate 🎓      |
@@ -336,7 +340,7 @@ Worked across full-stack development with a focus on building and understanding 
 | Certification                                      | Issuer                 | Year |
 | -------------------------------------------------- | ---------------------- | ---: |
 | 🧠 Introduction to Generative AI for Data Analysis | Microsoft              | 2025 |
-| ☁️ Azure AI Fundamentals (AZ-900)                  | Microsoft              | 2024 |
+| ☁️ Azure AI Fundamentals                  | Microsoft              | 2024 |
 | 📊 IBM SPSS Predictive Analytics Modeller          | IBM                    | 2024 |
 | 🐍 Python For Everybody                            | University of Michigan | 2023 |
 | 🤖 Machine Learning for All                        | University of London   | 2023 |
@@ -413,6 +417,8 @@ Worked across full-stack development with a focus on building and understanding 
 
 ### 💬 Open to
 
+**AI/ML Fresher — Hyderabad / Bengaluru / Remote · Immediate Joiner**
+
 **AI Engineering • ML Engineering • GenAI • Research • Full-Stack AI**
 
 </div>
@@ -428,16 +434,3 @@ Worked across full-stack development with a focus on building and understanding 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,45:312E81,75:18181B,100:09090B&height=130&section=footer"/>
 
 </div>
-```
-
-### One important upgrade I made
-
-I would **not** put the two papers under a generic “Publications” list. Your research is one of the strongest differentiators in your profile, so the README now makes it a major section:
-
-> **IEEE-Published Research → AI Engineering → Production Projects**
-
-That positioning is much stronger for **AI Engineer / GenAI Engineer / ML Engineer** applications than presenting yourself primarily as a recent graduate.
-
-Also, I kept the Google Drive buttons exactly as you supplied them, so clicking **“Read IEEE Research Paper”** goes directly to each paper.
-
-If you later give me your **actual IEEE Xplore publication URLs**, I strongly recommend replacing the Drive buttons with **“IEEE Xplore” + “PDF”** buttons. That would make the research section look considerably more authoritative.
